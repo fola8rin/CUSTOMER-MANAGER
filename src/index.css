@@ -1,0 +1,551 @@
+.logo {
+  width: 180px;
+  background-color: aqua;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 30px;
+}
+
+
+.divlogo{
+ position: fixed;
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+
+  width: 200px;
+
+}
+.divlogo2 {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+
+  width: 200px;
+  margin-top: 250px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px;
+  width: 160px;
+margin:30px;
+  text-decoration: none;
+  color: black;
+  border-radius: 10px;
+
+  transition: background-color 0.25s;
+}
+
+.icons:hover {
+  background-color: aqua;
+}
+
+.linkicon {
+  width: 20px;
+  height: 20px;
+}
+
+
+.homepage {
+  min-height: 100vh;
+  margin-left: 220px;
+  padding: 40px;
+  background-color: white;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.welcome h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.welcome p {
+  font-size: 18px;
+  color: #555;
+}
+
+.about-manager {
+  background-color: #f5ffff;
+  border-left: 5px solid aqua;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.about-manager h2,
+.how-to-use h2 {
+  color: #222;
+}
+
+.about-manager p {
+  line-height: 1.7;
+  color: #555;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.step {
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #f8f8f8;
+  border: 1px solid #eee;
+  transition: 0.25s;
+}
+
+.step:hover {
+  background-color: aqua;
+  transform: translateY(-5px);
+}
+
+.step h3 {
+  margin-bottom: 10px;
+}
+
+.step p {
+  line-height: 1.6;
+  color: #555;
+}
+
+
+
+.form {
+  width: 350px;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  background-color: white;
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+  margin: 100px auto;
+}
+
+.form input {
+  padding: 15px;
+
+  border: 2px solid #ddd;
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  outline: none;
+
+  transition: 0.25s;
+}
+
+.form input:focus {
+  border-color: aqua;
+  box-shadow: 0 0 5px aqua;
+}
+
+.form button {
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: aqua;
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+.form button:hover {
+  background-color: #00cccc;
+  transform: translateY(-2px);
+}
+
+
+
+.headingtwo{
+  margin-right: 550px;
+}
+
+
+
+
+
+.info {
+  width: 450px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  background-color: white;
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+  margin: 40px auto;
+}
+
+.info input,
+.info textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px;
+
+  border: 2px solid #ddd;
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-family: inherit;
+
+  outline: none;
+
+  transition: 0.25s;
+}
+
+.info input:focus,
+.info textarea:focus {
+  border-color: aqua;
+  box-shadow: 0 0 5px aqua;
+}
+
+.info textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.info button {
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: aqua;
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+
+
+.addcustomerbtn {
+  
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: aqua;
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+
+   }
+
+
+
+
+   .addcustomerbtn:hover{
+
+
+    background-color: #00cccc;
+  transform: translateY(-2px);
+
+
+
+   }
+.info button:hover {
+  background-color: #00cccc;
+  transform: translateY(-2px);
+}
+
+
+
+.customerlist {
+  width: 60%;
+  margin: 40px auto;
+}
+
+.listheader,
+.customerrow {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 3fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.listheader {
+  background-color: aqua;
+  padding: 10px;
+  border-radius: 10px 10px 0 0;
+  font-weight: bold;
+}
+
+.customerrow {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  background-color: white;
+}
+
+.customerrow:hover {
+  background-color: #f0ffff;
+}
+
+.customerrow button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.customerrow .linkicon {
+  width: 20px;
+  height: 20px;
+}
+
+
+
+
+
+.customerlistII {
+  width: 60%;
+  margin: 40px auto;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.listheaderII,
+.customerrowII {
+  display: grid;
+  grid-template-columns: 1fr 4fr 4fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.listheaderII {
+  background-color: aqua;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.customerrowII {
+  padding: 18px 20px;
+  border-bottom: 1px solid #eeeeee;
+  transition: background-color 0.2s ease;
+}
+
+.customerrowII:hover {
+  background-color: #f0ffff;
+}
+
+.customerrowII span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customerrowII:last-child {
+  border-bottom: none;
+}
+
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .homepage {
+    margin-left: 200px;
+    padding: 30px 20px;
+  }
+
+  .customerlist,
+  .customerlistII {
+    width: 90%;
+  }
+
+  .listheader,
+  .customerrow {
+    grid-template-columns: 1fr 1.5fr 1.5fr 2fr 1.5fr;
+    gap: 10px;
+  }
+
+  .info {
+    width: 80%;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  /* SIDEBAR */
+
+  .divlogo,
+  .divlogo2 {
+    position: static;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    align-items: center;
+  }
+
+  .divlogo2 {
+    margin-top: 0;
+  }
+
+  .logo {
+    width: 150px;
+    margin-bottom: 10px;
+  }
+
+  .icons {
+    width: 90%;
+    margin: 5px 0;
+    justify-content: center;
+  }
+
+
+  /* MAIN CONTENT */
+
+  .homepage {
+    margin-left: 0;
+    padding: 20px 15px;
+  }
+
+
+  /* WELCOME */
+
+  .welcome h1 {
+    font-size: 30px;
+  }
+
+  .welcome p {
+    font-size: 16px;
+  }
+
+
+  /* ABOUT */
+
+  .about-manager {
+    padding: 20px;
+  }
+
+
+  /* STEPS */
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .step {
+    padding: 20px;
+  }
+
+
+  /* FORM */
+
+  .form {
+    width: 90%;
+    box-sizing: border-box;
+    padding: 25px;
+    margin: 50px auto;
+  }
+
+
+  /* CUSTOMER FORM */
+
+  .info {
+    width: 90%;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 30px auto;
+  }
+
+
+  /* ADD CUSTOMER BUTTON */
+
+  .addcustomerbtn {
+    width: 100%;
+  }
+
+
+  /* CUSTOMER LIST */
+
+  .customerlist,
+  .customerlistII {
+    width: 100%;
+    margin: 30px auto;
+    overflow-x: auto;
+  }
+
+  .listheader,
+  .customerrow {
+    min-width: 700px;
+  }
+
+  .listheaderII,
+  .customerrowII {
+    min-width: 500px;
+  }
+
+
+  /* HEADINGS */
+
+  .headingtwo,
+  .headingthree {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: center;
+  }
+
+}
