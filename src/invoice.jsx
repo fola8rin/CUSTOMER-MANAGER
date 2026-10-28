@@ -1,4 +1,4 @@
-import { supabase } from "./supabase";
+
 import { useState, useEffect } from "react";
 import Header from "./Header";
 import add from "./assets/plus.png";

@@ -13,6 +13,7 @@ const Homepage = () => {
   <div className="welcome">
     <h1>Welcome, ADMIN 👋</h1>
 
+
     <p>
       CUSTOMER MANAGER is a simple dashboard that helps you organize,
       track, and manage your customers in one place.
