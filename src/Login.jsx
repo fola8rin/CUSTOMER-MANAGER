@@ -43,9 +43,16 @@ const navigate = useNavigate();
       <div className="form">
        <h1 className="headingthree">Simplify Customer Management. Stay Organized. Grow Your Business.
 
-            email === "12" && password === "1234"
+             
 
        </h1>
+         
+            <p className="passwordandemail">     (email === "12" && password === "1234")         </p>
+         
+
+
+
+
 
         <input
           type="text"
